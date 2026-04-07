@@ -1,4 +1,5 @@
-# Hi there, I'm Abdul Hanan! 👋
+# Abdul Hanan 🎓 
+[![](https://img.shields.io/badge/Education-TU_Dortmund-green?style=flat-square&logo=google-scholar)](https://www.tu-dortmund.de/)
 
 ### 📊 Data Science Specialist | Python & Django Developer | Insights Architect
 
@@ -33,16 +34,9 @@ I am a dedicated **Data Science student at TU Dortmund**, driven by the art of t
 
 ---
 
----
+## 📊 My GitHub Performance
 
-## 📈 My GitHub Stats
-
-![Abdul's GitHub stats](https://github-readme-stats.vercel.app/api?username=abdulhanan-github&show_icons=true&theme=radical&cache_seconds=1800)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abdulhanan-github&layout=compact&theme=radical&cache_seconds=1800)
-
----
-
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=abdulhanan-github&theme=radical)
 ---
 
 ## 🤝 Let's Connect!
