@@ -1,16 +1,57 @@
-- 👋 Hi, I’m @abdulhanan-github
-- 👀 I’m interested in Data Science
-- 🌱 I’m currently learning python
-- 📫 abdulhanansst@gmail.com
+# Abdul Hanan 🎓 
+[![](https://img.shields.io/badge/Education-TU_Dortmund-green?style=flat-square&logo=google-scholar)](https://www.tu-dortmund.de/)
 
-<!---
-abdulhanan-github/abdulhanan-github is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-### Please mention more info, this is last updated five years ago  
+### 📊 Data Science Specialist | Python & Django Developer | Insights Architect
 
-**We are interested**
 
-1. one
-2. Two
-3. Three
+I am a dedicated **Data Science student at TU Dortmund**, driven by the art of turning raw, chaotic data into elegant, actionable narratives. I bridge the gap between robust backend development and sophisticated statistical analysis.
+
+---
+
+## 🚀 About Me
+
+- 🎓 **Current Pursuit:** Mastering the depths of Data Science at **TU Dortmund**, Germany.
+- 🐍 **Backend Mastery:** Architecting scalable web applications using **Django** and **Python**.
+- 📈 **Data Sorcery:** Transforming numbers into visual stories with the Python scientific stack.
+- 📑 **Legacy Tools:** Advanced expertise in **Excel** for high-speed data auditing and reporting.
+- 💡 **Philosophy:** "Data is the new oil, but only if you have the right engine to refine it."
+
+---
+
+## 🛠️ Technical Arsenal
+
+### **The Data Science Toolkit**
+| Library | Specialty |
+| :--- | :--- |
+| **Pandas** | High-performance data manipulation and structural analysis. |
+| **NumPy** | Advanced computational logic and multi-dimensional array processing. |
+| **Matplotlib** | Engineering precise, publication-quality static visualizations. |
+| **Seaborn** | Crafting sophisticated, aesthetically pleasing statistical graphics. |
+
+### **Web & Development**
+- **Frameworks:** Django, Flask
+- **Languages:** Python (Expert), SQL
+- **Other Skills:** Advanced Excel Modeling, Git/GitHub, Exploratory Data Analysis (EDA)
+
+---
+
+## 📊 My GitHub Performance
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=abdulhanan-github&theme=radical)
+---
+
+## 🤝 Let's Connect!
+
+I'm always open to collaborating on **Data Science projects**, **Django builds**, or discussing the latest trends in **AI and Analytics**.
+
+- 🔭 I’m currently working on: Advanced Predictive Modeling.
+- 🌱 I’m currently learning: Deep Learning and Neural Networks.
+- 💬 Ask me about: Why Python is the king of data.
+- 📫 How to reach me: [abdulhanansst@gmail.com]
+
+---
+
+<p align="center">
+  <i>"Code is poetry, and data is the truth."</i>
+</p>
+
